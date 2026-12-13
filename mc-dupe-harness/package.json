@@ -1,0 +1,16 @@
+{
+  "name": "mc-dupe-harness",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automated duplication-exploit regression tester for a self-hosted Minecraft server (offline staging only).",
+  "type": "commonjs",
+  "bin": {
+    "dupe-harness": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.20.1"
+  }
+}
